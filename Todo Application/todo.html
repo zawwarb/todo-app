@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Firebase Todo App</title>
+
+  <!-- Firebase version 8.3.3 -->
+  <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Todo Application</h1>
+    <hr>
+    <input id="todoInput" placeholder="Enter Todo..." type="text" />
+    <button id="addBtn" onclick="addTodo()">Add Todo</button>
+    <button id="deleteAllBtn" onclick="deleteAll()">Delete All</button>
+    <ul id="list"></ul>
+  </div>
+<hr>
+
+  <!-- JS -->
+  <script src="app.js"></script>
+</body>
+</html>
